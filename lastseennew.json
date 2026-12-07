@@ -115,40 +115,8 @@
       }
     },
     {
-      "Title": "A SKY FULL OF STARS STADIUM BKB STADIUM",
-      "ID": 110058400189777,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "AFTERSHOCK BKB",
-      "ID": 111352584608087,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "ALL I ASK BKB",
-      "ID": 114160977752626,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "ALL I NEED BKB",
       "ID": 129986644581690,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "ALL OF ME BKB",
-      "ID": 84882820190260,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -211,22 +179,6 @@
       }
     },
     {
-      "Title": "BABY",
-      "ID": 129938432080977,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "BAD",
-      "ID": 135629133800837,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "BAILANDO BKB",
       "ID": 99791315091098,
       "PlaybackSpeed": 0.43,
@@ -267,22 +219,6 @@
       }
     },
     {
-      "Title": "BIJLI PA PA PA BKB",
-      "ID": 103716935786773,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "BLACKHOLE BKB",
-      "ID": 131351132976342,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "BLOODLINE BKB",
       "ID": 128012426749805,
       "PlaybackSpeed": 0.43,
@@ -299,24 +235,8 @@
       }
     },
     {
-      "Title": "BOUNCE & PA",
-      "ID": 98978279897133,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "BRAND NEW DAY BKB",
       "ID": 78550836509117,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "BRAND NEW DAY",
-      "ID": 92491291411576,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -339,22 +259,6 @@
       }
     },
     {
-      "Title": "CALLING BKB",
-      "ID": 108476485517364,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "CANT STOP LOVING YOU",
-      "ID": 110008959860583,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "CHICA LOCA",
       "ID": 72477935477484,
       "PlaybackSpeed": 0.43,
@@ -365,14 +269,6 @@
     {
       "Title": "CLOSE YOUR EYES BKB",
       "ID": 120466551142946,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "CONCRETE ANGEL BKB STADIUM",
-      "ID": 123234838740399,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -427,22 +323,6 @@
       }
     },
     {
-      "Title": "DORA DORA BKB",
-      "ID": 98965945420795,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "DORA DORA",
-      "ID": 134695131091522,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "DOYA DOYAAH",
       "ID": 118819108333880,
       "PlaybackSpeed": 0.43,
@@ -459,40 +339,8 @@
       }
     },
     {
-      "Title": "DRUNK TEXT BKB",
-      "ID": 109327079569703,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "DRUNK TEXT",
-      "ID": 127454277261725,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "DYNASTY BKB STADIUM",
       "ID": 126146863711208,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "EASY ON ME BKB",
-      "ID": 116882951639722,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "EMERGENCY BKB",
-      "ID": 97852003170820,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -509,22 +357,6 @@
     {
       "Title": "FATE OF OPHELIA BKB",
       "ID": 131893856041310,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "FATE OF OPHELIA",
-      "ID": 78668546181912,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "FEEL THIS MOMENT BKB",
-      "ID": 107066175707735,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -555,22 +387,6 @@
       }
     },
     {
-      "Title": "GAM GAM BKB",
-      "ID": 119177601140367,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "GOD IS A GIRL BKB",
-      "ID": 73526355563346,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "GOODBYE BKB",
       "ID": 111688189821734,
       "PlaybackSpeed": 0.43,
@@ -595,32 +411,8 @@
       }
     },
     {
-      "Title": "HEROES BKB",
-      "ID": 137391730268638,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "HEROES STADIUM BKB STADIUM",
-      "ID": 94492665304854,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "HOLY GRAIL BKB",
       "ID": 99599712723745,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "HOW DO YOU DO",
-      "ID": 108719947039396,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -635,14 +427,6 @@
       }
     },
     {
-      "Title": "IF I LOSE MYSELF BKB",
-      "ID": 95630457438658,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "IN AND OUT OF LOVE BKB [139349719635680]",
       "ID": 131184377838006,
       "PlaybackSpeed": 0.43,
@@ -651,24 +435,8 @@
       }
     },
     {
-      "Title": "IN AND OUT OF LOVE BKB [86872090824880]",
-      "ID": 95576247359288,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "INDO LIFE BKB",
       "ID": 108166765036611,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "IS IT LOVE IS IT TRUTH",
-      "ID": 84703729162694,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -739,14 +507,6 @@
       }
     },
     {
-      "Title": "MAGIC - RUDE BKB",
-      "ID": 121818139797993,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "MEJIKUHIBINIU BKB",
       "ID": 79139653701976,
       "PlaybackSpeed": 0.43,
@@ -758,22 +518,6 @@
       "Title": "MIDDLE BKB",
       "ID": 95828156897015,
       "PlaybackSpeed": 1,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "MILLION STARS BKB STADIUM",
-      "ID": 98725089032045,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "MINEFIELDS BKB",
-      "ID": 85220668013905,
-      "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
       }
@@ -6849,24 +6593,8 @@
       }
     },
     {
-      "Title": "AVICII - THE NIGHT INDB",
-      "ID": 122933287396486,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "BAD",
       "ID": 88134503545102,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "BARA BERE",
-      "ID": 84576392589114,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -6897,14 +6625,6 @@
       }
     },
     {
-      "Title": "DANZA KUDURO",
-      "ID": 101172461738282,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "DIE ON THIS HILL INDB",
       "ID": 84308616088495,
       "PlaybackSpeed": 0.43,
@@ -6929,14 +6649,6 @@
       }
     },
     {
-      "Title": "GARMIANI INDB",
-      "ID": 107674983326825,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "IN THE NAME OF LOVE INDB",
       "ID": 95349720192316,
       "PlaybackSpeed": 0.43,
@@ -6945,32 +6657,8 @@
       }
     },
     {
-      "Title": "KISS KISS BANG X WHOOPSIE BKB",
-      "ID": 135450377364452,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "MIAMI MOMY INDB",
       "ID": 102897352299146,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "MONEY INDB",
-      "ID": 85765427597392,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "MOVE DAT THING",
-      "ID": 138252325588678,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -7033,24 +6721,8 @@
       }
     },
     {
-      "Title": "THIS IS WHAT IT FEELS LIKE",
-      "ID": 127655251209138,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "TIMLESS BOUNCE INDB",
       "ID": 117275047196252,
-      "PlaybackSpeed": 0.43,
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
-      "Title": "WAKA WAKA INDB",
-      "ID": 112005884924947,
       "PlaybackSpeed": 0.43,
       "VoiceEffects": {
         "PitchShift": 1
@@ -7378,6 +7050,512 @@
         0.435,
         0.417
       ],
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "DJ AMBYAR": [
+    {
+      "Title": "DJ LILO",
+      "ID": 116528956912354,
+      "PlaybackSpeed": 0.51,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NRESNANI",
+      "ID": 108729300626734,
+      "PlaybackSpeed": 0.51,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ KICAU MANIA",
+      "ID": 128343149474930,
+      "PlaybackSpeed": 0.49,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ SAYANG",
+      "ID": 121306745189152,
+      "PlaybackSpeed": 0.46,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ LOSDOL",
+      "ID": 111440463870509,
+      "PlaybackSpeed": 0.47,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKHIRE LUNGO",
+      "ID": 133803537306214,
+      "PlaybackSpeed": 0.47,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ STEL KENDO",
+      "ID": 130139739679748,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ KLEBUS X KELANGAN",
+      "ID": 126617476418098,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NGUPAYAKNE",
+      "ID": 128351727801005,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKU RAPOPO",
+      "ID": 117632223988258,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ WUYUNG",
+      "ID": 115684986709848,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NGEYEL",
+      "ID": 102406503243500,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKU TENANG",
+      "ID": 105249869191547,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ DEMI KOWE",
+      "ID": 88322580191504,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TRESNO LIYANE",
+      "ID": 111456461076375,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ PANDONGAKU",
+      "ID": 95514993462657,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ REMBULAN",
+      "ID": 132176221932377,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ CUNDAMANI",
+      "ID": 120424461150266,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AYANG AYANG",
+      "ID": 86587904865817,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TRABAS",
+      "ID": 119987321749158,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKU BUKAN BONEKAMU",
+      "ID": 77651793236077,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ BUKAN PEMBALAP MOTOGP",
+      "ID": 135171987887009,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ ANGIN DALU",
+      "ID": 97126628071132,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ KIRANG",
+      "ID": 118338279461720,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NINJA OPO VESPA",
+      "ID": 121319305732023,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TALINING ASMORO",
+      "ID": 94445726914400,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ OPLOSAN",
+      "ID": 77207186412282,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ SAKTENANE 2",
+      "ID": 89747805943495,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ MENDEM KANGEN",
+      "ID": 138745337231308,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TANPO HUBUNGAN 2",
+      "ID": 94440499013258,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "PRAU LAYAR",
+      "ID": 90180817598128,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ PELAMPIASAN 2",
+      "ID": 72110819745375,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ DURUNG IKHLAS",
+      "ID": 73824775739812,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ SIDO RONDO",
+      "ID": 106136229293133,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "BREAKBEAT AMBYAR": [
+    {
+      "Title": "BKB NEMEN",
+      "ID": 78666204202979,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KISINAN 1",
+      "ID": 133295948549911,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB DUMES",
+      "ID": 128680679382558,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB LOSDOL",
+      "ID": 93844296873368,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KERTONYONO MEDOT JANJI",
+      "ID": 79308111961836,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB TRESNO TEKAN MATI",
+      "ID": 88932065442587,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB WIRANG",
+      "ID": 112448530123179,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB DENOK",
+      "ID": 91882633859586,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB TUNGGAL EKA",
+      "ID": 119035036539918,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB ROPANG",
+      "ID": 139159657695127,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KALAH",
+      "ID": 83313294945108,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KICAU MANIA",
+      "ID": 136774093007863,
+      "PlaybackSpeed": 0.51,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB RAISO NGAPUSI 2",
+      "ID": 71191147248151,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB TAMBAL BAN",
+      "ID": 84634384926732,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB SUGENG DALU",
+      "ID": 70902090745044,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB ANGEL",
+      "ID": 127144540507400,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "HIPHOP JAVA": [
+    {
+      "Title": "WAROG PONOROGO",
+      "ID": 94154400537523,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "SONG OF SABTAMA",
+      "ID": 106341268598979,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "MATA PANDA",
+      "ID": 77111788865959,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "HIPDUT AMBYAR": [
+    {
+      "Title": "HIPDUT ALUN ALUN NGANJUK",
+      "ID": 97108987840583,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT LANANG TENAN",
+      "ID": 127430264071286,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT KISINAN",
+      "ID": 112528970545530,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT PELANGGARAN",
+      "ID": 88144704325691,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT LOSDOL",
+      "ID": 88541248468605,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT PEDHOT JANJI",
+      "ID": 73973118575540,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "SKA REGGAE AMBYAR": [
+    {
+      "Title": "SKA KISINAN 2",
+      "ID": 83429395110309,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "SKA TANPO HUBUNGAN",
+      "ID": 109845305368991,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "SKA DENOK",
+      "ID": 98079105236579,
+      "PlaybackSpeed": 1,
       "VoiceEffects": {
         "PitchShift": 1
       }
