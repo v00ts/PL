@@ -1353,20 +1353,6 @@
       }
     },
     {
-      "Title": "Zedd - Clarity (ft. Foxes)",
-      "ID": [
-        97841351011159,
-        125647182958098
-      ],
-      "PlaybackSpeed": [
-        0.435,
-        0.435
-      ],
-      "VoiceEffects": {
-        "PitchShift": 1
-      }
-    },
-    {
       "Title": "Zedd - The Middle (ft. Maren Morris & Grey)",
       "ID": 114323606157874,
       "PlaybackSpeed": 0.435,
@@ -7392,6 +7378,512 @@
         0.435,
         0.417
       ],
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "DJ AMBYAR": [
+    {
+      "Title": "DJ LILO",
+      "ID": 116528956912354,
+      "PlaybackSpeed": 0.51,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NRESNANI",
+      "ID": 108729300626734,
+      "PlaybackSpeed": 0.51,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ KICAU MANIA",
+      "ID": 128343149474930,
+      "PlaybackSpeed": 0.49,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ SAYANG",
+      "ID": 121306745189152,
+      "PlaybackSpeed": 0.46,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ LOSDOL",
+      "ID": 111440463870509,
+      "PlaybackSpeed": 0.47,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKHIRE LUNGO",
+      "ID": 133803537306214,
+      "PlaybackSpeed": 0.47,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ STEL KENDO",
+      "ID": 130139739679748,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ KLEBUS X KELANGAN",
+      "ID": 126617476418098,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NGUPAYAKNE",
+      "ID": 128351727801005,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKU RAPOPO",
+      "ID": 117632223988258,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ WUYUNG",
+      "ID": 115684986709848,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NGEYEL",
+      "ID": 102406503243500,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKU TENANG",
+      "ID": 105249869191547,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ DEMI KOWE",
+      "ID": 88322580191504,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TRESNO LIYANE",
+      "ID": 111456461076375,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ PANDONGAKU",
+      "ID": 95514993462657,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ REMBULAN",
+      "ID": 132176221932377,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ CUNDAMANI",
+      "ID": 120424461150266,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AYANG AYANG",
+      "ID": 86587904865817,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TRABAS",
+      "ID": 119987321749158,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ AKU BUKAN BONEKAMU",
+      "ID": 77651793236077,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ BUKAN PEMBALAP MOTOGP",
+      "ID": 135171987887009,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ ANGIN DALU",
+      "ID": 97126628071132,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ KIRANG",
+      "ID": 118338279461720,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ NINJA OPO VESPA",
+      "ID": 121319305732023,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TALINING ASMORO",
+      "ID": 94445726914400,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ OPLOSAN",
+      "ID": 77207186412282,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ SAKTENANE 2",
+      "ID": 89747805943495,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ MENDEM KANGEN",
+      "ID": 138745337231308,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ TANPO HUBUNGAN 2",
+      "ID": 94440499013258,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "PRAU LAYAR",
+      "ID": 90180817598128,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ PELAMPIASAN 2",
+      "ID": 72110819745375,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ DURUNG IKHLAS",
+      "ID": 73824775739812,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "DJ SIDO RONDO",
+      "ID": 106136229293133,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "BREAKBEAT AMBYAR": [
+    {
+      "Title": "BKB NEMEN",
+      "ID": 78666204202979,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KISINAN 1",
+      "ID": 133295948549911,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB DUMES",
+      "ID": 128680679382558,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB LOSDOL",
+      "ID": 93844296873368,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KERTONYONO MEDOT JANJI",
+      "ID": 79308111961836,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB TRESNO TEKAN MATI",
+      "ID": 88932065442587,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB WIRANG",
+      "ID": 112448530123179,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB DENOK",
+      "ID": 91882633859586,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB TUNGGAL EKA",
+      "ID": 119035036539918,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB ROPANG",
+      "ID": 139159657695127,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KALAH",
+      "ID": 83313294945108,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB KICAU MANIA",
+      "ID": 136774093007863,
+      "PlaybackSpeed": 0.51,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB RAISO NGAPUSI 2",
+      "ID": 71191147248151,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB TAMBAL BAN",
+      "ID": 84634384926732,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB SUGENG DALU",
+      "ID": 70902090745044,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "BKB ANGEL",
+      "ID": 127144540507400,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "HIPHOP JAVA": [
+    {
+      "Title": "WAROG PONOROGO",
+      "ID": 94154400537523,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "SONG OF SABTAMA",
+      "ID": 106341268598979,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "MATA PANDA",
+      "ID": 77111788865959,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "HIPDUT AMBYAR": [
+    {
+      "Title": "HIPDUT ALUN ALUN NGANJUK",
+      "ID": 97108987840583,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT LANANG TENAN",
+      "ID": 127430264071286,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT KISINAN",
+      "ID": 112528970545530,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT PELANGGARAN",
+      "ID": 88144704325691,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT LOSDOL",
+      "ID": 88541248468605,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "HIPDUT PEDHOT JANJI",
+      "ID": 73973118575540,
+      "PlaybackSpeed": 0.5,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    }
+  ],
+  "SKA REGGAE AMBYAR": [
+    {
+      "Title": "SKA KISINAN 2",
+      "ID": 83429395110309,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "SKA TANPO HUBUNGAN",
+      "ID": 109845305368991,
+      "PlaybackSpeed": 1,
+      "VoiceEffects": {
+        "PitchShift": 1
+      }
+    },
+    {
+      "Title": "SKA DENOK",
+      "ID": 98079105236579,
+      "PlaybackSpeed": 1,
       "VoiceEffects": {
         "PitchShift": 1
       }
